@@ -215,6 +215,9 @@ define function "HasRecentDiagnosticReport"(ReportCodes List<String>, ReferenceD
     and "IsReportWithinDaysBefore"(O, ReferenceDate, LookbackDays)
   )
 
+// 病理報告檢體種類含 colon（不區分大小寫，支援跨行）。
+define "ColonSpecimenPattern": '(?is).*colon.*'
+
 // CRC 三個月內有檢查報告，符合任一即可：
 //   (1) LOINC 65755-1
 //   (2) LOINC 66121-5 且檢體種類（DiagnosticReport.code.text）含 colon
@@ -235,7 +238,7 @@ define function "HasRecentCRCDiagnosticReport"(ReferenceDate DateTime, LookbackD
               and Cdg.code in CodeConcept.PathologyReportCode
           )
           and O.code.text is not null
-          and Matches(O.code.text.value, CodeConcept.ColonSpecimenPattern)
+          and Matches(O.code.text.value, "ColonSpecimenPattern")
         )
       )
   )
