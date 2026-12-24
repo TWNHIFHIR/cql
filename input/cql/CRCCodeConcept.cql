@@ -40,6 +40,11 @@ define "PembrolizumabImage": { 'B00BZZZ', 'B01BZZZ', 'B020ZZZ', 'B02BZZZ', 'B030
 //檢查報告
 define "DiagnosticReportCode": { '65755-1' }
 
+//檢查報告（病理報告，須搭配檢體種類含 colon）
+define "PathologyReportCode": { '66121-5' }
+
+define "ColonSpecimenPattern": '(?is).*colon.*'
+
 //GeneTest
 define "GeneTest": { '21702-6', '21703-4', '21719-0', '21720-8', '53620-1', '53621-9', '75974-6', '81420-2', '82535-6', '83059-6', '83060-4', '85509-8', '85510-6' , '104287-7' }
 

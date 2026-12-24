@@ -215,6 +215,31 @@ define function "HasRecentDiagnosticReport"(ReportCodes List<String>, ReferenceD
     and "IsReportWithinDaysBefore"(O, ReferenceDate, LookbackDays)
   )
 
+// CRC 三個月內有檢查報告，符合任一即可：
+//   (1) LOINC 65755-1
+//   (2) LOINC 66121-5 且檢體種類（DiagnosticReport.code.text）含 colon
+define function "HasRecentCRCDiagnosticReport"(ReferenceDate DateTime, LookbackDays Integer):
+  exists (
+    [DiagnosticReport] O
+    where "IsReportWithinDaysBefore"(O, ReferenceDate, LookbackDays)
+      and (
+        exists (
+          O.code.coding Cdg
+          where Cdg in CodeConcept.LOINC
+            and Cdg.code in CodeConcept.DiagnosticReportCode
+        )
+        or (
+          exists (
+            O.code.coding Cdg
+            where Cdg in CodeConcept.LOINC
+              and Cdg.code in CodeConcept.PathologyReportCode
+          )
+          and O.code.text is not null
+          and Matches(O.code.text.value, CodeConcept.ColonSpecimenPattern)
+        )
+      )
+  )
+
 //============================================
 // 共用邏輯：癌症分期 M 值檢核
 // 適用於各 Library 的 M>=1 規則

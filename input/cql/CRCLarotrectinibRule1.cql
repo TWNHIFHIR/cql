@@ -103,7 +103,7 @@ define "1規則1-2-1-3=癌症分期分數或結果為M>=1":
 
 //條件2-1-4
 define "1規則1-2-1-4=三個月內有檢查報告":
-  Reusable."HasRecentDiagnosticReport"(CodeConcept.DiagnosticReportCode, "本次事前審查申請日期", 90)
+  Reusable."HasRecentCRCDiagnosticReport"("本次事前審查申請日期", 90)
 
 define "1規則1-2-1=轉移性實體腫瘤":
   Reusable."主要疾病之ICD-10使用C18、C19、C20、C21"

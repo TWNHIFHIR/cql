@@ -112,7 +112,7 @@ define "1規則3-3=癌症分期分數或結果為M>=1":
 
 //條件4
 define "1規則3-4=三個月內有檢查報告":
-  Reusable."HasRecentDiagnosticReport"(CodeConcept.DiagnosticReportCode, "本次事前審查申請日期", 90)
+  Reusable."HasRecentCRCDiagnosticReport"("本次事前審查申請日期", 90)
 
 //條件5
 define "1規則3-5=用藥線別為第一線":

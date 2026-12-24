@@ -65,7 +65,7 @@ define "1規則1-1-3=癌症分期分數或結果為M>=1":
 
 //條件1-4
 define "1規則1-1-4=三個月內有檢查報告":
-  Reusable."HasRecentDiagnosticReport"(CodeConcept.DiagnosticReportCode, "本次事前審查申請日期", 90)
+  Reusable."HasRecentCRCDiagnosticReport"("本次事前審查申請日期", 90)
 
 //條件1
 define "1規則1-1=轉移性大腸直腸癌":

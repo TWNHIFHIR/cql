@@ -75,7 +75,7 @@ define "1規則2-2=三個月內有影像報告":
 
 //條件3
 define "1規則2-3=三個月內有檢查報告":
-  Reusable."HasRecentDiagnosticReport"(CodeConcept.DiagnosticReportCode, "本次事前審查申請日期", 90)
+  Reusable."HasRecentCRCDiagnosticReport"("本次事前審查申請日期", 90)
 
 //條件4
 define "1規則2-4=癌症分期分數或結果為M>=1":
