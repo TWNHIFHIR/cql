@@ -1,11 +1,11 @@
 <table class="grid rwd-table" style="background-color:#ffffe6;width: 100%;">
     <tbody>
     <tr>
-      <td colspan="4"><i>Official URL</i>: <span class="copy-text">https://twcore.mohw.gov.tw/ig/cql/ImplementationGuide/tw.gov.mohw.nhi.cql<button title="" class="btn-copy" data-clipboard-text="https://twcore.mohw.gov.tw/ig/pas/ImplementationGuide/tw.gov.mohw.nhi.cql" data-original-title="複製URL"></button></span></td>
-      <td><i>Version</i>:<span class="copy-text">0.0.1 <button title="" class="btn-copy" data-clipboard-text="https://twcore.mohw.gov.tw/ig/pas/ImplementationGuide/tw.gov.mohw.nhi.cql|0.0.1" data-original-title="複製含版本資訊的URL"></button></span></td>
+      <td colspan="4"><i>Official URL</i>: <span class="copy-text">https://twcore.mohw.gov.tw/ig/cql/ImplementationGuide/tw.gov.mohw.nhi.cql<button title="" class="btn-copy" data-clipboard-text="https://twcore.mohw.gov.tw/ig/cql/ImplementationGuide/tw.gov.mohw.nhi.cql" data-original-title="複製URL"></button></span></td>
+      <td><i>Version</i>:<span class="copy-text">0.0.1 <button title="" class="btn-copy" data-clipboard-text="https://twcore.mohw.gov.tw/ig/cql/ImplementationGuide/tw.gov.mohw.nhi.cql|0.0.1" data-original-title="複製含版本資訊的URL"></button></span></td>
     </tr>
     <tr>
-      <td colspan="4"><i>NPM package name</i>: tw.gov.mohw.nhi.pas</td>
+      <td colspan="4"><i>NPM package name</i>: tw.gov.mohw.nhi.cql</td>
       <td><i>Computable Name</i>: <span style="font-family: monospace;">TWCQL</span></td>
     </tr>
   </tbody>

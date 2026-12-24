@@ -439,6 +439,12 @@
       <title value="Libraries下載"/>
       <generation value="markdown"/>
     </page>
+
+    <page>
+      <nameUrl value="ImplementationGuide-tw.gov.mohw.nhi.cql.html"/>
+      <title value="IG 資訊"/>
+      <generation value="markdown"/>
+    </page>
   </page>
   
     <parameter>
